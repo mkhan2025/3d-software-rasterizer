@@ -1,0 +1,24 @@
+# Build artifacts
+main
+main-debug
+*.o
+*.dSYM/
+
+# Output files
+*.ppm
+FRAME_BUFFER.ppm
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Language server cache
+.ccls-cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
